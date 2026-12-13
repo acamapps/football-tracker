@@ -1,13 +1,13 @@
 # Who's playing? ⚽
-## 📅 Schedule for: Saturday, 12 December 2026
-_Last checked: 12 December 2026 at 15:38 UK Time_
+## 📅 Schedule for: Sunday, 13 December 2026
+_Last checked: 13 December 2026 at 14:29 UK Time_
 
-- **12:45**: Chelsea Women v London City Lionesses (Women's Super League)
-  *Broadcaster(s): BBC One, BBC iPlayer, BBC Sport Website*
+- **13:30**: Ipswich Town Women v Southampton Women (Women's FA Cup Third Round)
+  *Broadcaster(s): Channel 4*
 
-- **17:30**: East Kilbride v East Fife (Scottish League One)
+- **14:00**: Inter Milan v Torino (Serie A)
   *Broadcaster(s): BBC iPlayer, BBC Sport Website*
 
-- **17:30**: Rangers Women v Partick Thistle Women (SWPL1)
-  *Broadcaster(s): BBC iPlayer, BBC Sport Website*
+- **17:00**: Penybont v Holyhead Hotspur (Welsh Cup Fourth Round)
+  *Broadcaster(s): S4C, BBC iPlayer, S4C Online*
 
