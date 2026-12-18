@@ -1,7 +1,10 @@
 # Who's playing? ⚽
-## 📅 Schedule for: Thursday, 17 December 2026
-_Last checked: 17 December 2026 at 07:20 UK Time_
+## 📅 Schedule for: Friday, 18 December 2026
+_Last checked: 18 December 2026 at 06:40 UK Time_
 
-- **20:00**: Fleetwood Town v Everton (Carabao Cup Quarter-Final)
-  *Broadcaster(s): ITV1, STV, ITVX, STV Player*
+- **19:30**: Bayern Munich v Werder Bremen (Bundesliga)
+  *Broadcaster(s): BBC iPlayer, BBC Sport Website*
+
+- **19:30**: Queen's Park v Raith Rovers (Scottish Championship)
+  *Broadcaster(s): BBC Scotland, BBC iPlayer, BBC Sport Website*
 
