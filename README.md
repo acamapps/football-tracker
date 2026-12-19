@@ -1,10 +1,10 @@
 # Who's playing? ⚽
-## 📅 Schedule for: Friday, 18 December 2026
-_Last checked: 18 December 2026 at 06:40 UK Time_
+## 📅 Schedule for: Saturday, 19 December 2026
+_Last checked: 19 December 2026 at 06:19 UK Time_
 
-- **19:30**: Bayern Munich v Werder Bremen (Bundesliga)
-  *Broadcaster(s): BBC iPlayer, BBC Sport Website*
+- **12:30**: Birmingham City v West Ham United (Championship)
+  *Broadcaster(s): ITV1, STV, ITVX, STV Player*
 
-- **19:30**: Queen's Park v Raith Rovers (Scottish Championship)
-  *Broadcaster(s): BBC Scotland, BBC iPlayer, BBC Sport Website*
+- **12:45**: Cambrian United v Haverfordwest County (Cymru Premier)
+  *Broadcaster(s): BBC iPlayer, S4C Online, BBC Sport Website*
 
