@@ -1,7 +1,5 @@
 # Who's playing? ⚽
-## 📅 Schedule for: Sunday, 20 December 2026
-_Last checked: 20 December 2026 at 06:27 UK Time_
+## 📅 Schedule for: Monday, 21 December 2026
+_Last checked: 21 December 2026 at 07:19 UK Time_
 
-- **19:45**: Roma v Juventus (Serie A)
-  *Broadcaster(s): BBC iPlayer, BBC Sport Website*
-
+No remaining free-to-air UK matches listed for today.
