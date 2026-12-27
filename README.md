@@ -1,7 +1,5 @@
 # Who's playing? ⚽
-## 📅 Schedule for: Saturday, 26 December 2026
-_Last checked: 26 December 2026 at 07:19 UK Time_
+## 📅 Schedule for: Sunday, 27 December 2026
+_Last checked: 27 December 2026 at 07:18 UK Time_
 
-- **12:45**: Trefelin BGC v Briton Ferry (Cymru Premier)
-  *Broadcaster(s): BBC iPlayer, S4C Online, BBC Sport Website*
-
+No remaining free-to-air UK matches listed for today.
