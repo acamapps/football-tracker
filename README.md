@@ -1,7 +1,7 @@
 # Who's playing? ⚽
-## 📅 Schedule for: Tuesday, 29 December 2026
-_Last checked: 29 December 2026 at 08:23 UK Time_
+## 📅 Schedule for: Wednesday, 30 December 2026
+_Last checked: 30 December 2026 at 07:58 UK Time_
 
-- **19:45**: Linfield v Coleraine (Northern Irish Premiership)
-  *Broadcaster(s): BBC iPlayer, BBC Sport Website*
+- **19:45**: Rangers v Dundee (Scottish Premiership)
+  *Broadcaster(s): RangersTV*
 
