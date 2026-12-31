@@ -1,7 +1,7 @@
 # Who's playing? ⚽
-## 📅 Schedule for: Wednesday, 30 December 2026
-_Last checked: 30 December 2026 at 07:58 UK Time_
+## 📅 Schedule for: Thursday, 31 December 2026
+_Last checked: 31 December 2026 at 07:58 UK Time_
 
-- **19:45**: Rangers v Dundee (Scottish Premiership)
-  *Broadcaster(s): RangersTV*
+- **12:30**: Cardiff Met University v Barry Town United (Cymru Premier)
+  *Broadcaster(s): BBC iPlayer, BBC Sport Website*
 
