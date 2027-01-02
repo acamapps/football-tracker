@@ -1,5 +1,7 @@
 # Who's playing? ⚽
-## 📅 Schedule for: Friday, 01 January 2027
-_Last checked: 01 January 2027 at 08:27 UK Time_
+## 📅 Schedule for: Saturday, 02 January 2027
+_Last checked: 02 January 2027 at 07:46 UK Time_
 
-No remaining free-to-air UK matches listed for today.
+- **18:00**: Glentoran v Cliftonville (Northern Irish Premiership)
+  *Broadcaster(s): BBC iPlayer, BBC Sport Website*
+
